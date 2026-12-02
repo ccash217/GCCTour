@@ -39,11 +39,11 @@ Zero code changes, by design (no absolute URLs anywhere):
 
 ---
 
-## World Clock (offline) — `world-clock/`
+## Straight Path World Clock (offline) — `world-clock/`
 
-A separate offline app for planning calls across time zones (linked from the hub's nav).
+A general Straight Path tool for planning calls across time zones (also linked from the hub's nav). Live at **https://ccash217.github.io/GCCTour/world-clock/** (GitHub Pages, published from `main`). Hidden from search engines (`noindex`).
 
-- **Groups:** save sets of cities (e.g. "Main Group", "GCC Tour"); tap the group name to switch, create, rename, duplicate or delete.
+- **Groups:** save sets of cities (starts with "Main Group": Orlando, Berlin, Bangkok); tap the group name to switch, create, rename, duplicate or delete.
 - **Add by city:** 400+ built-in cities (search works offline), any IANA time zone, "My location" (GPS), or a custom place with its own name.
 - **Timeline:** scroll sideways — every row moves together. Colours show day / twilight / night, calculated from each city's real sunrise and sunset; the green line marks work hours. The "Best meeting times" row shows when everyone is working (green) or awake (amber).
 - **Copy button:** copies the time under the pink line, e.g. `10:00 AM Orlando / 16:00 Berlin / 22:00 Bangkok`. The format (12h / 24h / mixed) is in Settings (☰).

@@ -1,6 +1,6 @@
 {
-  "name": "Travel World Clock",
-  "short_name": "World Clock",
+  "name": "Straight Path World Clock",
+  "short_name": "SP Clock",
   "description": "Offline world clock for planning meetings across time zones, with day/night and sunset views.",
   "start_url": "./",
   "scope": "./",

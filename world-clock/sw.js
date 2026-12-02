@@ -1,5 +1,5 @@
 /* Offline cache for the World Clock. Bump VERSION after editing any file. */
-const VERSION = 'twc-v1';
+const VERSION = 'spwc-v2';
 const FILES = ['./', 'index.html', 'cities.js', 'manifest.webmanifest', 'icon.svg', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
